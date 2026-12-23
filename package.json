@@ -1,0 +1,14 @@
+{
+  "name": "farmlinker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FarmLinker - Agriculture Marketplace connecting farmers and buyers",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed"
+  },
+  "keywords": ["agriculture", "marketplace", "farmer", "buyer", "farmlinker"],
+  "author": "",
+  "license": "ISC"
+}
